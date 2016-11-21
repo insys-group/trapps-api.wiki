@@ -30,23 +30,6 @@ Notes
 * System will send notifications for every activity happened in the system. Recipients will be configurable
 * System will have different roles for the users and access to data/feature will be based on these roles
 
-
-#Entities/Business Objects
-* Business (It represents client, vendor, pivotal and INSYS practice)
-* Opportunity
-* Engagement
-* EngagementOpening
-* Project
-* Role 
-* Skill
-* Contract
-* Contract Detail
-* Person
-* Interview
-* Feedback
-* Assignment
-* Training
-
 #Technologies
 Spring Cloud, Spring Security(OAuth2), Spring MVC (Thymleaf), MySQL, AngularJS (ES6?), Bootstrap (Responsive SPA).
 
