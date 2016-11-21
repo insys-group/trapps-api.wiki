@@ -1,4 +1,3 @@
-#Background
 INSYS Pivotal Practice is responsible for finding opportunities, creating client engagements, hiring, training and placements. All of these activities are being carried out using excel/word documents shared between practice leaders. The idea of this proposed system is to automate the process and provide practice leaders a way to perform these activities more efficiently and manage the process in a better way.
 
 Following are some of the high level requirements collected by the team in a conference call from the business users (David and Brad).
